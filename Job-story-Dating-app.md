@@ -1,4 +1,4 @@
 ### Swipen door mensen en foto's heen. 
 
-Ik wil in de dating app foto's kunnen bekijken van gebruikers (gallerij) en er doorheen kunenn swipen. Daarnaast wil ik ook personen kunnen swipen naar links en naar rechts om deze te liken en disliken. 
 
+Wanneer ik door mensen/dieren/objecten heen swipe/scroll wil ik door persoonlijke foto's heen kunnen swipen, zodat ik het profiel kan bekijken. 
